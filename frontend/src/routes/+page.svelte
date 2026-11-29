@@ -35,25 +35,28 @@
 
   const tracks = [
     {
-      title: 'Every cell in my body',
-      src: trackEveryCellInMyBody,
-    },
-    {
-      title: "I'm so happy for this new day",
+      title: 'Happy for this new day',
       src: trackHappyForThisNewDay,
     },
-    { title: 'Joy in stillness', src: trackJoyInStillness },
     {
       title: 'Unconditional love',
       src: trackUnconditionalLove,
     },
     {
-      title: 'Peace on earth',
-      src: trackPeaceOnEarth,
+      title: 'Every cell in my body',
+      src: trackEveryCellInMyBody,
     },
     {
-      title: 'Which thought do you choose',
+      title: 'Joy in stillness',
+      src: trackJoyInStillness,
+    },
+    {
+      title: 'Vilken tanke väljer du?',
       src: trackWhichThoughtDoYouChoose,
+    },
+    {
+      title: 'Peace on earth',
+      src: trackPeaceOnEarth,
     },
   ]
 </script>
