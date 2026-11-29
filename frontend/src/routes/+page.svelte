@@ -18,6 +18,9 @@
   import trackEveryCellInMyBody from '$assets/every-cell-in-my-body.wav'
   import trackHappyForThisNewDay from '$assets/im-so-happy-for-this-new-day.wav'
   import trackJoyInStillness from '$assets/joy-in-stillness.wav'
+  import trackUnconditionalLove from '$assets/unconditional-love.wav'
+  import trackPeaceOnEarth from '$assets/peace-on-earth.wav'
+  import trackWhichThoughtDoYouChoose from '$assets/vilken-tanke-valjer-du.wav'
 
   import { events } from '../lib/constants'
   const siteName = 'Sacred Varda Music'
@@ -44,15 +47,19 @@
     { id: 'track-3', title: 'Joy in stillness', src: trackJoyInStillness },
     {
       id: 'track-4',
-      title: 'Every cell in my body',
-      src: trackEveryCellInMyBody,
+      title: 'Unconditional love',
+      src: trackUnconditionalLove,
     },
     {
       id: 'track-5',
-      title: "I'm so happy for this new day",
-      src: trackHappyForThisNewDay,
+      title: 'Peace on earth',
+      src: trackPeaceOnEarth,
     },
-    { id: 'track-6', title: 'Joy in stillness', src: trackJoyInStillness },
+    {
+      id: 'track-6',
+      title: 'Which thought do you choose',
+      src: trackWhichThoughtDoYouChoose,
+    },
   ]
 </script>
 
