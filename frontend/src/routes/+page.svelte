@@ -35,28 +35,23 @@
 
   const tracks = [
     {
-      id: 'track-1',
       title: 'Every cell in my body',
       src: trackEveryCellInMyBody,
     },
     {
-      id: 'track-2',
       title: "I'm so happy for this new day",
       src: trackHappyForThisNewDay,
     },
-    { id: 'track-3', title: 'Joy in stillness', src: trackJoyInStillness },
+    { title: 'Joy in stillness', src: trackJoyInStillness },
     {
-      id: 'track-4',
       title: 'Unconditional love',
       src: trackUnconditionalLove,
     },
     {
-      id: 'track-5',
       title: 'Peace on earth',
       src: trackPeaceOnEarth,
     },
     {
-      id: 'track-6',
       title: 'Which thought do you choose',
       src: trackWhichThoughtDoYouChoose,
     },
@@ -154,8 +149,9 @@
             <div
               class="max-h-[38rem] space-y-3 overflow-y-auto pr-2 sm:h-[32rem] sm:max-h-[32rem]"
             >
-              {#each tracks as track (track.id)}
+              {#each tracks as track, i (track.title)}
                 <article
+                  id={`track-${i + 1}`}
                   class="min-w-0 rounded-2xl border border-white/70 bg-white/55 p-3 shadow-sm shadow-slate-900/5 backdrop-blur-sm transition-colors focus-within:bg-white/75 hover:bg-white/75 sm:p-4"
                 >
                   <h2
