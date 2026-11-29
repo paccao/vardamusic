@@ -25,7 +25,7 @@
   //   dateStyle: 'full',
   // })
   const coverImage = {
-    src: '/images/music-cover.jpg',
+    src: crystalBowlsTuning,
     alt: 'Your music collection',
   }
 
@@ -41,6 +41,17 @@
       src: trackHappyForThisNewDay,
     },
     { id: 'track-3', title: 'Joy in stillness', src: trackJoyInStillness },
+    {
+      id: 'track-4',
+      title: 'Every cell in my body',
+      src: trackEveryCellInMyBody,
+    },
+    {
+      id: 'track-5',
+      title: "I'm so happy for this new day",
+      src: trackHappyForThisNewDay,
+    },
+    { id: 'track-6', title: 'Joy in stillness', src: trackJoyInStillness },
   ]
 </script>
 
@@ -119,41 +130,37 @@
           <Divider class="my-8" />
 
           <section
-            class="grid grid-cols-1 gap-5 sm:grid-cols-[minmax(12rem,0.85fr)_minmax(0,1.4fr)] sm:items-start sm:gap-6 lg:gap-8"
+            aria-label="Music snippets"
+            class="grid grid-cols-1 items-stretch gap-5 sm:grid-cols-[minmax(12rem,0.85fr)_minmax(0,1.4fr)] sm:gap-6 lg:gap-8"
           >
             <div
-              class="overflow-hidden rounded-2xl border border-white/70 bg-white/45 p-2 shadow-lg shadow-slate-900/5 backdrop-blur-sm"
+              class="relative h-[66.667svh] max-h-[66.667svh] w-full overflow-hidden sm:h-full sm:max-h-none sm:min-h-[24rem] sm:rounded-2xl sm:border sm:border-white/70 sm:bg-white/45 sm:p-2 sm:shadow-lg sm:shadow-slate-900/5"
             >
-              <img
+              <enhanced:img
                 src={coverImage.src}
                 alt={coverImage.alt}
-                class="aspect-[16/10] w-full rounded-xl object-cover sm:aspect-square"
+                class="h-full w-full object-contain sm:rounded-xl sm:object-cover"
                 loading="lazy"
               />
-              <p
-                class="px-3 py-3 text-sm font-medium tracking-wide text-slate-700"
-              >
-                Your music collection
-              </p>
             </div>
 
             <div
-              class="max-h-[28rem] space-y-3 overflow-y-auto overscroll-contain pr-2 sm:max-h-[32rem]"
+              class="max-h-[38rem] space-y-3 overflow-y-auto overscroll-contain pr-2 sm:h-[32rem] sm:max-h-[32rem]"
+              aria-label="Available tracks"
             >
               {#each tracks as track (track.id)}
                 <article
-                  class="rounded-2xl border border-white/70 bg-white/55 p-4 shadow-sm shadow-slate-900/5 backdrop-blur-sm transition-colors focus-within:bg-white/75 hover:bg-white/75"
+                  class="min-w-0 rounded-2xl border border-white/70 bg-white/55 p-3 shadow-sm shadow-slate-900/5 backdrop-blur-sm transition-colors hover:bg-white/75 focus-within:bg-white/75 sm:p-4"
                 >
-                  <h2
-                    class="mb-3 text-sm leading-snug font-semibold text-slate-800 sm:text-base"
-                  >
+                  <h2 class="mb-3 text-sm font-semibold leading-snug text-slate-800 sm:text-base">
                     {track.title}
                   </h2>
 
-                  <audio controls preload="none" class="w-full">
+                  <audio controls preload="none" class="block w-full max-w-full">
                     <source src={track.src} type="audio/mpeg" />
                     Your browser does not support audio playback.
                   </audio>
+                </article>
                 </article>
               {/each}
             </div>
