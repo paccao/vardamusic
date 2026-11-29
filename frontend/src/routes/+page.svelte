@@ -119,13 +119,15 @@
           <Divider class="my-4" />
 
           <p class="mx-auto max-w-sm py-2 text-center text-balance">
-            I have just started building a library of my meditation music, to
-            help you raise your frequency, and also calm your nervous system.
-            Some of them has a text file included so that you can fully anchor.
+            My library of meditation music and uplifting music are taking place.
+            My music will make you feel more aligned with who you truly are,
+            help you to calm your nervous system and make you more grounded.
           </p>
           <p class="mx-auto max-w-sm py-2 text-center">
-            You can buy some of my music already, just send me an email. You can
-            also listen to my music on instagram <a
+            You can buy some of my music already just by sending me a email. To
+            many songs are a short text or meditation included. Price between
+            150-190 SEK. My music will soon be able to listen to on Subvert.fm
+            You can also listen on my instagram <a
               href={instagramProfileLink}
               class="inline-block font-medium text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:text-[#004b47] focus:underline"
             >
@@ -332,6 +334,18 @@
                 <div class="flex justify-center pt-8 text-center">
                   <EncryptedEmail />
                 </div>
+
+                <p class="pt-4">
+                  More sound concerts has taken place. If you want to book a
+                  Sound Concert you can contact me. I work together with a
+                  multitalented musician from Gothenburg,
+                  <span class="block"
+                    >Gunnel Samuelsson - flutes and bass clarinet.</span
+                  >
+                  <span class="block"
+                    >Maggan Allerth - composer, voice, piano, saxophone.</span
+                  >
+                </p>
               </div>
             </section>
 
