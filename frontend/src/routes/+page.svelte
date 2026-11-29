@@ -11,15 +11,37 @@
   import treeOfVarda from '$assets/tree-of-varda.jpeg?enhanced'
   import treeOfVardaWithText from '$assets/tree-of-varda-with-text.jpeg?enhanced'
   import magganPlayingSaxophone from '$assets/maggan-playing-the-saxophone.png?enhanced'
-  import motherMarySong from '$assets/mother-mary-1.wav'
   import trolleboSaxophoneMeditations from '$assets/trollebo-saxophone-meditations.jpeg?enhanced'
   import soundConcert1 from '$assets/sound-concert-1.png?enhanced'
+  import trackMotherMarySong from '$assets/mother-mary-1.wav'
+  import trackEveryCellInMyBody from '$assets/every-cell-in-my-body.wav'
+  import trackHappyForThisNewDay from '$assets/im-so-happy-for-this-new-day.wav'
+  import trackJoyInStillness from '$assets/joy-in-stillness.wav'
+
   import { events } from '../lib/constants'
   const siteName = 'Sacred Varda Music'
 
   // const bakingCourseDate = new Date('2026-03-21').toLocaleString('sv-SE', {
   //   dateStyle: 'full',
   // })
+  const coverImage = {
+    src: '/images/music-cover.jpg',
+    alt: 'Your music collection',
+  }
+
+  const tracks = [
+    {
+      id: 'track-1',
+      title: 'Every cell in my body',
+      src: trackEveryCellInMyBody,
+    },
+    {
+      id: 'track-2',
+      title: "I'm so happy for this new day",
+      src: trackHappyForThisNewDay,
+    },
+    { id: 'track-3', title: 'Joy in stillness', src: trackJoyInStillness },
+  ]
 </script>
 
 <Layout class="max-w-3xl xs:px-4" footer>
@@ -68,7 +90,7 @@
             </p>
           </div>
           <audio controls class="mx-auto my-8">
-            <source src={motherMarySong} type="audio/wav" />
+            <source src={trackMotherMarySong} type="audio/wav" />
             Your browser does not support the audio element.
           </audio>
           <p class="mx-auto max-w-sm text-center text-balance">
@@ -93,6 +115,49 @@
               @vardamusic44
             </a>
           </p>
+
+          <Divider class="my-8" />
+
+          <section
+            class="grid grid-cols-1 gap-5 sm:grid-cols-[minmax(12rem,0.85fr)_minmax(0,1.4fr)] sm:items-start sm:gap-6 lg:gap-8"
+          >
+            <div
+              class="overflow-hidden rounded-2xl border border-white/70 bg-white/45 p-2 shadow-lg shadow-slate-900/5 backdrop-blur-sm"
+            >
+              <img
+                src={coverImage.src}
+                alt={coverImage.alt}
+                class="aspect-[16/10] w-full rounded-xl object-cover sm:aspect-square"
+                loading="lazy"
+              />
+              <p
+                class="px-3 py-3 text-sm font-medium tracking-wide text-slate-700"
+              >
+                Your music collection
+              </p>
+            </div>
+
+            <div
+              class="max-h-[28rem] space-y-3 overflow-y-auto overscroll-contain pr-2 sm:max-h-[32rem]"
+            >
+              {#each tracks as track (track.id)}
+                <article
+                  class="rounded-2xl border border-white/70 bg-white/55 p-4 shadow-sm shadow-slate-900/5 backdrop-blur-sm transition-colors focus-within:bg-white/75 hover:bg-white/75"
+                >
+                  <h2
+                    class="mb-3 text-sm leading-snug font-semibold text-slate-800 sm:text-base"
+                  >
+                    {track.title}
+                  </h2>
+
+                  <audio controls preload="none" class="w-full">
+                    <source src={track.src} type="audio/mpeg" />
+                    Your browser does not support audio playback.
+                  </audio>
+                </article>
+              {/each}
+            </div>
+          </section>
 
           <Divider class="my-8" />
 
@@ -315,18 +380,21 @@
               </h2>
               <div class="mx-auto mb-2 max-w-screen-sm">
                 <p class="my-2">
-                  The next saxophone meditation will be on the {new Date('2026-09-6').toLocaleString('en-GB', {
+                  The next saxophone meditation will be on the {new Date(
+                    '2026-09-6',
+                  ).toLocaleString('en-GB', {
                     dateStyle: 'long',
-                  })}, 15.00,
-                  swedish time.
+                  })}, 15.00, swedish time.
                 </p>
 
                 <p class="my-2">
-                    The upcoming saxophonemeditation will be in partnership with Kulturgläntan and will take place in Olofstorp, Fänneslunda. <a
-                        href="https://kulturglantan.se/Start/Kalendarium/"
-                        target="_blank"
-                        class="text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:underline"
-                    >Link to Kulturgläntans website.</a>
+                  The upcoming saxophonemeditation will be in partnership with
+                  Kulturgläntan and will take place in Olofstorp, Fänneslunda. <a
+                    href="https://kulturglantan.se/Start/Kalendarium/"
+                    target="_blank"
+                    class="text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:underline"
+                    >Link to Kulturgläntans website.</a
+                  >
                 </p>
 
                 <p class="my-2">
@@ -341,7 +409,8 @@
                 och lugn vid saxofonmeditationen." /Lars
               </p>
               <p class="mx-auto my-4 max-w-screen-sm italic">
-                🤍 "En helt fantastisk upplevelse av ljud som bara tog tag i en!" /Egon
+                🤍 "En helt fantastisk upplevelse av ljud som bara tog tag i
+                en!" /Egon
               </p>
 
               <Divider class="my-5" />
@@ -349,9 +418,12 @@
               <div class="mx-auto max-w-screen-sm">
                 <p class="my-4">
                   <span class="font-bold">When:</span>
-                  Upcoming meditations: {new Date('2026-09-6').toLocaleString('en-GB', {
-                    dateStyle: 'short',
-                  })}
+                  Upcoming meditations: {new Date('2026-09-6').toLocaleString(
+                    'en-GB',
+                    {
+                      dateStyle: 'short',
+                    },
+                  )}
                 </p>
                 <p class="my-2">
                   <span class="font-bold">Investment:</span>
@@ -371,7 +443,8 @@
                 </p>
                 <p class="my-2">
                   <span class="font-bold">Summertime: </span>
-                  Hembygdsgården in Algutstorp. 516 93 Rångedala or at Olofstorp, Fänneslunda
+                  Hembygdsgården in Algutstorp. 516 93 Rångedala or at Olofstorp,
+                  Fänneslunda
                 </p>
                 <p class="my-2">
                   <span class="font-bold">Wintertime: </span> Equmeniakyrkan, Hökerum.
