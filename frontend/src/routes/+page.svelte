@@ -13,6 +13,7 @@
   import magganPlayingSaxophone from '$assets/maggan-playing-the-saxophone.png?enhanced'
   import trolleboSaxophoneMeditations from '$assets/trollebo-saxophone-meditations.jpeg?enhanced'
   import soundConcert1 from '$assets/sound-concert-1.png?enhanced'
+  import trackGalleryCoverImage from '$assets/flowers.png'
   import trackMotherMarySong from '$assets/mother-mary-1.wav'
   import trackEveryCellInMyBody from '$assets/every-cell-in-my-body.wav'
   import trackHappyForThisNewDay from '$assets/im-so-happy-for-this-new-day.wav'
@@ -25,7 +26,7 @@
   //   dateStyle: 'full',
   // })
   const coverImage = {
-    src: crystalBowlsTuning,
+    src: trackGalleryCoverImage,
     alt: 'Your music collection',
   }
 
@@ -102,7 +103,7 @@
           </div>
           <audio controls class="mx-auto my-8">
             <source src={trackMotherMarySong} type="audio/wav" />
-            Your browser does not support the audio element.
+            Your browser does not support audio playback.
           </audio>
           <p class="mx-auto max-w-sm text-center text-balance">
             Mother Mary holds you in a pale blue light of belonging. Take a deep
@@ -130,7 +131,6 @@
           <Divider class="my-8" />
 
           <section
-            aria-label="Music snippets"
             class="grid grid-cols-1 items-stretch gap-5 sm:grid-cols-[minmax(12rem,0.85fr)_minmax(0,1.4fr)] sm:gap-6 lg:gap-8"
           >
             <div
@@ -145,22 +145,26 @@
             </div>
 
             <div
-              class="max-h-[38rem] space-y-3 overflow-y-auto overscroll-contain pr-2 sm:h-[32rem] sm:max-h-[32rem]"
-              aria-label="Available tracks"
+              class="max-h-[38rem] space-y-3 overflow-y-auto pr-2 sm:h-[32rem] sm:max-h-[32rem]"
             >
               {#each tracks as track (track.id)}
                 <article
-                  class="min-w-0 rounded-2xl border border-white/70 bg-white/55 p-3 shadow-sm shadow-slate-900/5 backdrop-blur-sm transition-colors hover:bg-white/75 focus-within:bg-white/75 sm:p-4"
+                  class="min-w-0 rounded-2xl border border-white/70 bg-white/55 p-3 shadow-sm shadow-slate-900/5 backdrop-blur-sm transition-colors focus-within:bg-white/75 hover:bg-white/75 sm:p-4"
                 >
-                  <h2 class="mb-3 text-sm font-semibold leading-snug text-slate-800 sm:text-base">
+                  <h2
+                    class="mb-3 text-sm leading-snug font-semibold text-slate-800 sm:text-base"
+                  >
                     {track.title}
                   </h2>
 
-                  <audio controls preload="none" class="block w-full max-w-full">
+                  <audio
+                    controls
+                    preload="none"
+                    class="block w-full max-w-full"
+                  >
                     <source src={track.src} type="audio/mpeg" />
                     Your browser does not support audio playback.
                   </audio>
-                </article>
                 </article>
               {/each}
             </div>
