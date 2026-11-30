@@ -558,7 +558,7 @@
               <div class="mx-auto mb-2 max-w-screen-sm">
                 Tuning is like nourishing sound for your voice and body. This
                 can provide a deeper healing in your body. I work with the
-                archangels and mother Mary.
+                archangels, universal angel Mary and mother Mary.
               </div>
 
               <p class="mx-auto my-4 max-w-screen-sm italic">
