@@ -11,7 +11,6 @@
   import treeOfVarda from '$assets/tree-of-varda.jpeg?enhanced'
   import treeOfVardaWithText from '$assets/tree-of-varda-with-text.jpeg?enhanced'
   import magganPlayingSaxophone from '$assets/maggan-playing-the-saxophone.png?enhanced'
-  import trolleboSaxophoneMeditations from '$assets/trollebo-saxophone-meditations.jpeg?enhanced'
   import soundConcert1 from '$assets/sound-concert-1.png?enhanced'
   import instrumentsAndNature from '$assets/instruments-and-nature.jpg'
 
@@ -27,9 +26,6 @@
   import { events } from '../lib/constants'
   const siteName = 'Sacred Varda Music'
 
-  // const bakingCourseDate = new Date('2026-03-21').toLocaleString('sv-SE', {
-  //   dateStyle: 'full',
-  // })
   const coverImage = {
     src: trackGalleryCoverImage,
     alt: 'Your music collection',
