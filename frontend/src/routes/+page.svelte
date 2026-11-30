@@ -379,6 +379,18 @@
 
                   <p class="pt-4">Comments about sacred sound sessions:</p>
                   <p class="pt-2 italic">
+                    🤍 "My body felt so relaxed. Your voice is so beautiful, all
+                    the different tones, harmonies you are bringing in, so
+                    beautiful.<span class="block"
+                      >I was transported to a planet, I know the name but I
+                      can't tell you now but it felt like home. The sounds you
+                      were making were familiar.</span
+                    ><span class="block"
+                      >A word that came to me was - surrender. Don't try, don't
+                      push, just surrender.</span
+                    >" /Liza
+                  </p>
+                  <p class="pt-2 italic">
                     🤍 "Att komma ned i varv, bara vara, jorda sig och dels få
                     sjunga efter lugnande pianotoner och sedan få lyssna till
                     klangskålarna ger energi & lugn. Tack Maggan!" /Marie
