@@ -22,6 +22,7 @@
   import trackUnconditionalLove from '$assets/unconditional-love.wav'
   import trackPeaceOnEarth from '$assets/peace-on-earth.wav'
   import trackWhichThoughtDoYouChoose from '$assets/vilken-tanke-valjer-du.wav'
+  import trackUnsure from '$assets/medley-part1-unsure.wav'
 
   import { events } from '../lib/constants'
   const siteName = 'Sacred Varda Music'
@@ -55,6 +56,14 @@
     {
       title: 'Peace on earth',
       src: trackPeaceOnEarth,
+    },
+    {
+      title: 'Medley part 1 - Unsure',
+      src: trackUnsure,
+    },
+    {
+      title: 'Medley part 2 - Allt kommer bli bra (coming soon)',
+      src: '',
     },
   ]
 </script>
@@ -173,14 +182,16 @@
                       {track.title}
                     </h2>
 
-                    <audio
-                      controls
-                      preload="none"
-                      class="block w-full max-w-full"
-                    >
-                      <source src={track.src} type="audio/mpeg" />
-                      Your browser does not support audio playback.
-                    </audio>
+                    {#if i !== 7}
+                      <audio
+                        controls
+                        preload="none"
+                        class="block w-full max-w-full"
+                      >
+                        <source src={track.src} type="audio/mpeg" />
+                        Your browser does not support audio playback.
+                      </audio>
+                    {/if}
                   </article>
                 {/each}
               </div>
