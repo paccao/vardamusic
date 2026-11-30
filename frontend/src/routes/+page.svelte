@@ -423,21 +423,24 @@
               </h2>
               <div class="mx-auto mb-2 max-w-screen-sm">
                 <p class="my-2">
-                  The next saxophone meditation will be on the {new Date(
-                    '2026-09-6',
-                  ).toLocaleString('en-GB', {
-                    dateStyle: 'long',
-                  })}, 15.00, swedish time.
+                  Would you like this calm your nervous system? Find more peace
+                  in your life, more clarity? Then you are welcome to saxophone
+                  meditation.
                 </p>
 
+                <Divider />
+
                 <p class="my-2">
-                  The upcoming saxophonemeditation will be in partnership with
-                  Kulturgläntan and will take place in Olofstorp, Fänneslunda. <a
-                    href="https://kulturglantan.se/Start/Kalendarium/"
-                    target="_blank"
-                    class="text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:underline"
-                    >Link to Kulturgläntans website.</a
-                  >
+                  The next saxophone meditation will be on {new Date(
+                    '2026-12-6',
+                  ).toLocaleString('en-GB', {
+                    dateStyle: 'medium',
+                  })}, 16.00, swedish time at Haganäs 105, Tvärred. The next
+                  occasion after that will be on {new Date(
+                    '2027-01-10',
+                  ).toLocaleString('en-GB', {
+                    dateStyle: 'medium',
+                  })}, 16.00 at the same address.
                 </p>
 
                 <p class="my-2">
@@ -447,6 +450,10 @@
                 </p>
               </div>
 
+              <p class="mx-auto my-4 max-w-screen-sm italic">
+                🤍 "Jag har mått så bra efter meditationen. Jag mådde till och
+                med bra i morse. Jag har kvar känslan. Så härligt!!!" /Kerstin
+              </p>
               <p class="mx-auto my-4 max-w-screen-sm italic">
                 🤍 "Att använda den egna rösten förstärker upplevelsen av frid
                 och lugn vid saxofonmeditationen." /Lars
@@ -459,39 +466,22 @@
               <Divider class="my-5" />
 
               <div class="mx-auto max-w-screen-sm">
-                <p class="my-4">
-                  <span class="font-bold">When:</span>
-                  Upcoming meditations: {new Date('2026-09-6').toLocaleString(
-                    'en-GB',
-                    {
-                      dateStyle: 'short',
-                    },
-                  )}
+                <p class="my-2">
+                  <span class="font-bold">Upcoming meditations:</span>
+                  : {new Date('2026-12-6').toLocaleString('en-GB', {
+                    dateStyle: 'medium',
+                  })}, {new Date('2027-01-10').toLocaleString('en-GB', {
+                    dateStyle: 'medium',
+                  })}, and {new Date('2027-02-7').toLocaleString('en-GB', {
+                    dateStyle: 'medium',
+                  })}
                 </p>
                 <p class="my-2">
                   <span class="font-bold">Investment:</span>
                   220 SEK
                 </p>
                 <p class="my-2">
-                  <span class="font-bold">Where: </span> Location may vary each
-                  meditation. Be sure to check my Instagram
-                  <a
-                    href={instagramProfileLink}
-                    target="_blank"
-                    class="text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:underline"
-                  >
-                    @vardamusic44
-                  </a>
-                  for the latest information.
-                </p>
-                <p class="my-2">
-                  <span class="font-bold">Summertime: </span>
-                  Hembygdsgården in Algutstorp. 516 93 Rångedala or at Olofstorp,
-                  Fänneslunda
-                </p>
-                <p class="my-2">
-                  <span class="font-bold">Wintertime: </span> Equmeniakyrkan, Hökerum.
-                  Vallvägen 2, 523 74 Hökerum.
+                  <span class="font-bold">Where: </span> Haganäs 105, Tvärred
                 </p>
 
                 <p class="py-2 text-center font-bold">
