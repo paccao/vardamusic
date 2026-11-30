@@ -123,6 +123,14 @@
             My music will make you feel more aligned with who you truly are,
             help you to calm your nervous system and make you more grounded.
           </p>
+
+          <p class="mx-auto max-w-sm py-2 text-center text-balance">
+            Some of my music will soon be available on <a
+              class="focus:underlineb47] inline-block font-medium text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:text-[#004b47]"
+              href="https://www.subvert.fm/">Subvert.fm</a
+            >. Titles: "Happy for this new day", "Every cell in my body", "Joy
+            in stillness" and more...
+          </p>
           <p class="mx-auto max-w-sm py-2 text-center">
             You can buy some of my music already just by sending me a email. To
             many songs are a short text or meditation included. Price between
@@ -291,7 +299,7 @@
                   class="mb-4 text-center font-display text-4xl font-bold"
                   id={events.soundConcerts.id}
                 >
-                  {events.soundConcerts.title} - 10:th may 17.00
+                  {events.soundConcerts.title} - 10:th may 2026
                 </h2>
                 <div class="mx-auto my-2 mb-2 max-w-screen-sm">
                   <p class="pt-4">
@@ -302,14 +310,14 @@
                     also activating experience for you.
                   </p>
 
-                  <p class="my-2">
+                  <!-- <p class="my-2">
                     <span class="font-bold">Where: </span> Equmeniakyrkan, Hökerum.
                     Vallvägen 2, 523 74 Hökerum.
-                  </p>
+                  </p> -->
 
-                  <p class="my-2">
+                  <!-- <p class="my-2">
                     <span class="font-bold">Cost: </span> 200 SEK, pay on site
-                  </p>
+                  </p> -->
                 </div>
 
                 <p class="pt-4">Comments from the concert:</p>
@@ -513,7 +521,10 @@
               </h2>
               <div class="flex justify-center">
                 <p class="my-2 max-w-screen-sm text-2xl">
-                  UPCOMING RETREAT the 9th of August 09:30 - 17:30 swedish time
+                  New opportunity: UPCOMING RETREAT on {new Date(
+                    '2027-02-7',
+                  ).toLocaleString('en-US', { dateStyle: 'medium' })}, 09:30 -
+                  17:30 swedish time near the lake
                 </p>
               </div>
 
@@ -556,18 +567,33 @@
                 archangels and mother Mary.
               </div>
 
+              <p class="mx-auto my-4 max-w-screen-sm italic">
+                🤍 "Maggan ingav ett lugn, hade närvaro och äkthet. Du såg och
+                månade om oss alla. Din saxofon, dina kristallskålar, dina
+                meddelanden och Lottas gongbad gjorde läkning på djup nivå. Jag
+                kände mig fylld av värme och kärlek när jag åkte hem. Efter
+                retreaten har jag känt mig mer energirik, samlad i mig själv och
+                förnöjsam. Jag längtar redan till nästa gång du har retreat 🙏"
+                /Anna-Lena
+              </p>
+
+              <p class="mx-auto my-4 max-w-screen-sm italic">
+                🤍 "Detta retreat var precis vad jag behövde i denna omtumlande
+                tid." /Wille
+              </p>
+
               <div class="mx-auto my-2 max-w-screen-sm">
                 <p>
                   Food is included in the price, mention if you have any
                   allergies.
                 </p>
                 <p>
-                  Investment in yourself: 1950 SEK. Book before 3rd of August at
-                  20:00.
+                  Investment in yourself: 1950 SEK. Book before 31st of January
+                  at 20:00.
                 </p>
                 <p>
-                  Early bird price before 15th of June is 1650 SEK. Full payment
-                  on the 4th of August is required.
+                  Early bird price before 15th of January is 1650 SEK. Full
+                  payment on the 1st of February is required.
                 </p>
               </div>
 
@@ -584,7 +610,7 @@
               <div class="mx-auto max-w-screen-sm">
                 <p class="my-2">
                   <span class="font-bold">Where:</span>
-                  Hällstads bygdegård. HÄLLSTAD 142, 523 95 Älmestad.
+                  Haganäs 105, Tvärred.
                 </p>
 
                 <p class="my-2">
