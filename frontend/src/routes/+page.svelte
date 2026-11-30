@@ -11,15 +11,61 @@
   import treeOfVarda from '$assets/tree-of-varda.jpeg?enhanced'
   import treeOfVardaWithText from '$assets/tree-of-varda-with-text.jpeg?enhanced'
   import magganPlayingSaxophone from '$assets/maggan-playing-the-saxophone.png?enhanced'
-  import motherMarySong from '$assets/mother-mary-1.wav'
-  import trolleboSaxophoneMeditations from '$assets/trollebo-saxophone-meditations.jpeg?enhanced'
   import soundConcert1 from '$assets/sound-concert-1.png?enhanced'
+  import instrumentsAndNature from '$assets/instruments-and-nature.jpg'
+
+  import trackGalleryCoverImage from '$assets/flowers.png'
+  import trackMotherMarySong from '$assets/mother-mary-1.wav'
+  import trackEveryCellInMyBody from '$assets/every-cell-in-my-body.wav'
+  import trackHappyForThisNewDay from '$assets/im-so-happy-for-this-new-day.wav'
+  import trackJoyInStillness from '$assets/joy-in-stillness.wav'
+  import trackUnconditionalLove from '$assets/unconditional-love.wav'
+  import trackPeaceOnEarth from '$assets/peace-on-earth.wav'
+  import trackWhichThoughtDoYouChoose from '$assets/vilken-tanke-valjer-du.wav'
+  import trackUnsure from '$assets/medley-part1-unsure.wav'
+
   import { events } from '../lib/constants'
   const siteName = 'Sacred Varda Music'
 
-  // const bakingCourseDate = new Date('2026-03-21').toLocaleString('sv-SE', {
-  //   dateStyle: 'full',
-  // })
+  const coverImage = {
+    src: trackGalleryCoverImage,
+    alt: 'Your music collection',
+  }
+
+  const tracks = [
+    {
+      title: 'Happy for this new day',
+      src: trackHappyForThisNewDay,
+    },
+    {
+      title: 'Unconditional love',
+      src: trackUnconditionalLove,
+    },
+    {
+      title: 'Every cell in my body',
+      src: trackEveryCellInMyBody,
+    },
+    {
+      title: 'Joy in stillness',
+      src: trackJoyInStillness,
+    },
+    {
+      title: 'Vilken tanke väljer du?',
+      src: trackWhichThoughtDoYouChoose,
+    },
+    {
+      title: 'Peace on earth',
+      src: trackPeaceOnEarth,
+    },
+    {
+      title: 'Medley part 1 - Unsure',
+      src: trackUnsure,
+    },
+    {
+      title: 'Medley part 2 - Allt kommer bli bra (coming soon)',
+      src: '',
+    },
+  ]
 </script>
 
 <Layout class="max-w-3xl xs:px-4" footer>
@@ -68,8 +114,8 @@
             </p>
           </div>
           <audio controls class="mx-auto my-8">
-            <source src={motherMarySong} type="audio/wav" />
-            Your browser does not support the audio element.
+            <source src={trackMotherMarySong} type="audio/wav" />
+            Your browser does not support audio playback.
           </audio>
           <p class="mx-auto max-w-sm text-center text-balance">
             Mother Mary holds you in a pale blue light of belonging. Take a deep
@@ -80,27 +126,77 @@
           <Divider class="my-4" />
 
           <p class="mx-auto max-w-sm py-2 text-center text-balance">
-            I have just started building a library of my meditation music, to
-            help you raise your frequency, and also calm your nervous system.
-            Some of them has a text file included so that you can fully anchor.
-          </p>
-
-          <p class="mx-auto max-w-sm py-2 text-center text-balance">
-            Some of my music will soon be available on <a
-              class="focus:underlineb47] inline-block font-medium text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:text-[#004b47]"
-              href="https://www.subvert.fm/">Subvert.fm</a
-            >. Titles: "Happy for this new day", "Every cell in my body", "Joy
-            in stillness" and more...
+            My library of meditation music and uplifting music are taking place.
+            My music will make you feel more aligned with who you truly are,
+            help you to calm your nervous system and make you more grounded.
           </p>
           <p class="mx-auto max-w-sm py-2 text-center">
-            You can buy some of my music already, just send me an email. You can
-            also listen to my music on instagram <a
+            You can buy some of my music already just by sending me an email. A
+            short text or meditation is included with many of the songs. Price
+            between 150-190 SEK. My music will soon be able to listen to on
+            Subvert.fm You can also listen on my instagram <a
               href={instagramProfileLink}
               class="inline-block font-medium text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:text-[#004b47] focus:underline"
             >
               @vardamusic44
             </a>
           </p>
+
+          <Divider class="my-8" />
+
+          <section
+            class="grid grid-cols-1 items-stretch gap-5 sm:grid-cols-[minmax(12rem,0.85fr)_minmax(0,1.4fr)] sm:gap-6 lg:gap-8"
+          >
+            <div
+              class="relative h-[66.667svh] max-h-[66.667svh] w-full overflow-hidden sm:h-full sm:max-h-none sm:min-h-[24rem] sm:rounded-2xl sm:border sm:border-white/70 sm:bg-white/45 sm:p-2 sm:shadow-lg sm:shadow-slate-900/5"
+            >
+              <enhanced:img
+                src={coverImage.src}
+                alt={coverImage.alt}
+                class="h-full w-full object-contain sm:rounded-xl sm:object-cover"
+                loading="lazy"
+              />
+            </div>
+
+            <div>
+              <div class="m-2 sm:m-0">
+                <p class="my-2">
+                  Here is a little taste test of my songs. Scroll through the
+                  library to find all of the tracks.
+                </p>
+                <p class="my-2">
+                  Recorded and mastered at SunningeSound studio.
+                </p>
+              </div>
+              <div
+                class="max-h-[38rem] space-y-3 overflow-y-auto pr-2 sm:h-[32rem] sm:max-h-[32rem]"
+              >
+                {#each tracks as track, i (track.title)}
+                  <article
+                    id={`track-${i + 1}`}
+                    class="min-w-0 rounded-2xl border border-white/70 bg-white/55 p-3 shadow-sm shadow-slate-900/5 backdrop-blur-sm transition-colors focus-within:bg-white/75 hover:bg-white/75 sm:p-4"
+                  >
+                    <h2
+                      class="mb-3 text-sm leading-snug font-semibold text-slate-800 sm:text-base"
+                    >
+                      {track.title}
+                    </h2>
+
+                    {#if i !== 7}
+                      <audio
+                        controls
+                        preload="none"
+                        class="block w-full max-w-full"
+                      >
+                        <source src={track.src} type="audio/mpeg" />
+                        Your browser does not support audio playback.
+                      </audio>
+                    {/if}
+                  </article>
+                {/each}
+              </div>
+            </div>
+          </section>
 
           <Divider class="my-8" />
 
@@ -258,6 +354,18 @@
                 <div class="flex justify-center pt-8 text-center">
                   <EncryptedEmail />
                 </div>
+
+                <p class="pt-4">
+                  More sound concerts has taken place. If you want to book a
+                  Sound Concert you can contact me. I work together with a
+                  multitalented musician from Gothenburg,
+                  <span class="block"
+                    >Gunnel Samuelsson - flutes and bass clarinet.</span
+                  >
+                  <span class="block"
+                    >Maggan Allerth - composer, voice, piano, saxophone.</span
+                  >
+                </p>
               </div>
             </section>
 
@@ -291,6 +399,18 @@
 
                   <p class="pt-4">Comments about sacred sound sessions:</p>
                   <p class="pt-2 italic">
+                    🤍 "My body felt so relaxed. Your voice is so beautiful, all
+                    the different tones, harmonies you are bringing in, so
+                    beautiful.<span class="block"
+                      >I was transported to a planet, I know the name but I
+                      can't tell you now but it felt like home. The sounds you
+                      were making were familiar.</span
+                    ><span class="block"
+                      >A word that came to me was - surrender. Don't try, don't
+                      push, just surrender.</span
+                    >" /Liza
+                  </p>
+                  <p class="pt-2 italic">
                     🤍 "Att komma ned i varv, bara vara, jorda sig och dels få
                     sjunga efter lugnande pianotoner och sedan få lyssna till
                     klangskålarna ger energi & lugn. Tack Maggan!" /Marie
@@ -314,25 +434,33 @@
 
             <section id={events.saxophonemeditations.id}>
               <enhanced:img
-                class="mx-auto h-auto w-full max-w-[350px] rounded-md object-cover"
-                src={trolleboSaxophoneMeditations}
-                alt="Saxophone meditations in the forest, a picture of a mystical creature in Rångedala"
+                class="mx-auto h-auto w-full max-w-[350px] rounded-md object-cover sm:max-w-[500px]"
+                src={instrumentsAndNature}
+                alt="Saxophone meditations in a clearing in the forest"
               />
               <h2 class="mt-8 mb-4 text-center font-display text-4xl font-bold">
                 {events.saxophonemeditations.title}
               </h2>
               <div class="mx-auto mb-2 max-w-screen-sm">
                 <p class="my-2">
+                  Would you like to calm your nervous system? Find more peace in
+                  your life, more clarity? Then you are welcome my saxophone
+                  meditations.
+                </p>
+
+                <Divider />
+
+                <p class="my-2">
                   The next saxophone meditation will be on {new Date(
-                    '2026-11-8',
-                  ).toLocaleString('en-US', {
-                    dateStyle: 'long',
+                    '2026-12-6',
+                  ).toLocaleString('en-GB', {
+                    dateStyle: 'medium',
                   })}, 16.00, swedish time at Haganäs 105, Tvärred. The next
                   occasion after that will be on {new Date(
-                    '2026-12-6',
-                  ).toLocaleString('en-US', {
-                    dateStyle: 'long',
-                  })} at the same address.
+                    '2027-01-10',
+                  ).toLocaleString('en-GB', {
+                    dateStyle: 'medium',
+                  })}, 16.00 at the same address.
                 </p>
 
                 <p class="my-2">
@@ -342,6 +470,10 @@
                 </p>
               </div>
 
+              <p class="mx-auto my-4 max-w-screen-sm italic">
+                🤍 "Jag har mått så bra efter meditationen. Jag mådde till och
+                med bra i morse. Jag har kvar känslan. Så härligt!!!" /Kerstin
+              </p>
               <p class="mx-auto my-4 max-w-screen-sm italic">
                 🤍 "Att använda den egna rösten förstärker upplevelsen av frid
                 och lugn vid saxofonmeditationen." /Lars
@@ -354,14 +486,15 @@
               <Divider class="my-5" />
 
               <div class="mx-auto max-w-screen-sm">
-                <p class="my-4">
-                  <span class="font-bold">When:</span>
-                  Upcoming meditations: {new Date('2026-11-8').toLocaleString(
-                    'en-US',
-                    {
-                      dateStyle: 'long',
-                    },
-                  )}
+                <p class="my-2">
+                  <span class="font-bold">Upcoming meditations:</span>
+                  : {new Date('2026-12-6').toLocaleString('en-GB', {
+                    dateStyle: 'medium',
+                  })}, {new Date('2027-01-10').toLocaleString('en-GB', {
+                    dateStyle: 'medium',
+                  })}, and {new Date('2027-02-7').toLocaleString('en-GB', {
+                    dateStyle: 'medium',
+                  })}
                 </p>
                 <p class="my-2">
                   <span class="font-bold">Investment:</span>
@@ -369,24 +502,7 @@
                 </p>
                 <p class="my-2">
                   <span class="font-bold">Where: </span> Haganäs 105, Tvärred
-                  <!-- <a
-                    href={instagramProfileLink}
-                    target="_blank"
-                    class="text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:underline"
-                  >
-                    @vardamusic44
-                  </a>
-                  for the latest information. -->
                 </p>
-                <!-- <p class="my-2">
-                  <span class="font-bold">Summertime: </span>
-                  Hembygdsgården in Algutstorp. 516 93 Rångedala or at Olofstorp,
-                  Fänneslunda
-                </p>
-                <p class="my-2">
-                  <span class="font-bold">Wintertime: </span> Equmeniakyrkan, Hökerum.
-                  Vallvägen 2, 523 74 Hökerum.
-                </p> -->
 
                 <p class="py-2 text-center font-bold">
                   ✨ You are welcome to register by sending me an email:
@@ -396,7 +512,7 @@
                 </div>
 
                 <p class="py-2 text-center">
-                  You can find updates to the event at my instagram: <a
+                  You can also find updates to the event at my instagram: <a
                     href={instagramProfileLink}
                     target="_blank"
                     class="text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:underline"
@@ -418,7 +534,7 @@
               <div class="flex justify-center">
                 <p class="my-2 max-w-screen-sm text-2xl">
                   New opportunity: UPCOMING RETREAT on {new Date(
-                    '2027-02-7',
+                    '2027-02-6',
                   ).toLocaleString('en-US', { dateStyle: 'medium' })}, 09:30 -
                   17:30 swedish time near the lake
                 </p>
@@ -460,7 +576,7 @@
               <div class="mx-auto mb-2 max-w-screen-sm">
                 Tuning is like nourishing sound for your voice and body. This
                 can provide a deeper healing in your body. I work with the
-                archangels and mother Mary.
+                archangels, universal angel Mary and mother Mary.
               </div>
 
               <p class="mx-auto my-4 max-w-screen-sm italic">
