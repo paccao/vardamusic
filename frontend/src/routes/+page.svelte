@@ -126,10 +126,10 @@
             help you to calm your nervous system and make you more grounded.
           </p>
           <p class="mx-auto max-w-sm py-2 text-center">
-            You can buy some of my music already just by sending me a email. To
-            many songs are a short text or meditation included. Price between
-            150-190 SEK. My music will soon be able to listen to on Subvert.fm
-            You can also listen on my instagram <a
+            You can buy some of my music already just by sending me an email. A
+            short text or meditation is included with many of the songs. Price
+            between 150-190 SEK. My music will soon be able to listen to on
+            Subvert.fm You can also listen on my instagram <a
               href={instagramProfileLink}
               class="inline-block font-medium text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:text-[#004b47] focus:underline"
             >
