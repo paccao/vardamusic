@@ -516,7 +516,7 @@
               <div class="flex justify-center">
                 <p class="my-2 max-w-screen-sm text-2xl">
                   New opportunity: UPCOMING RETREAT on {new Date(
-                    '2027-02-7',
+                    '2027-02-6',
                   ).toLocaleString('en-US', { dateStyle: 'medium' })}, 09:30 -
                   17:30 swedish time near the lake
                 </p>
