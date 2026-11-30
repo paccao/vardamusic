@@ -153,30 +153,41 @@
               />
             </div>
 
-            <div
-              class="max-h-[38rem] space-y-3 overflow-y-auto pr-2 sm:h-[32rem] sm:max-h-[32rem]"
-            >
-              {#each tracks as track, i (track.title)}
-                <article
-                  id={`track-${i + 1}`}
-                  class="min-w-0 rounded-2xl border border-white/70 bg-white/55 p-3 shadow-sm shadow-slate-900/5 backdrop-blur-sm transition-colors focus-within:bg-white/75 hover:bg-white/75 sm:p-4"
-                >
-                  <h2
-                    class="mb-3 text-sm leading-snug font-semibold text-slate-800 sm:text-base"
+            <div>
+              <div class="m-2 sm:m-0">
+                <p class="my-2">
+                  Here is a little taste test of my songs. Scroll through the
+                  library to find all of the tracks.
+                </p>
+                <p class="my-2">
+                  Recorded and mastered at SunningeSound studio.
+                </p>
+              </div>
+              <div
+                class="max-h-[38rem] space-y-3 overflow-y-auto pr-2 sm:h-[32rem] sm:max-h-[32rem]"
+              >
+                {#each tracks as track, i (track.title)}
+                  <article
+                    id={`track-${i + 1}`}
+                    class="min-w-0 rounded-2xl border border-white/70 bg-white/55 p-3 shadow-sm shadow-slate-900/5 backdrop-blur-sm transition-colors focus-within:bg-white/75 hover:bg-white/75 sm:p-4"
                   >
-                    {track.title}
-                  </h2>
+                    <h2
+                      class="mb-3 text-sm leading-snug font-semibold text-slate-800 sm:text-base"
+                    >
+                      {track.title}
+                    </h2>
 
-                  <audio
-                    controls
-                    preload="none"
-                    class="block w-full max-w-full"
-                  >
-                    <source src={track.src} type="audio/mpeg" />
-                    Your browser does not support audio playback.
-                  </audio>
-                </article>
-              {/each}
+                    <audio
+                      controls
+                      preload="none"
+                      class="block w-full max-w-full"
+                    >
+                      <source src={track.src} type="audio/mpeg" />
+                      Your browser does not support audio playback.
+                    </audio>
+                  </article>
+                {/each}
+              </div>
             </div>
           </section>
 
