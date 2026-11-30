@@ -13,6 +13,8 @@
   import magganPlayingSaxophone from '$assets/maggan-playing-the-saxophone.png?enhanced'
   import trolleboSaxophoneMeditations from '$assets/trollebo-saxophone-meditations.jpeg?enhanced'
   import soundConcert1 from '$assets/sound-concert-1.png?enhanced'
+  import instrumentsAndNature from '$assets/instruments-and-nature.jpg'
+
   import trackGalleryCoverImage from '$assets/flowers.png'
   import trackMotherMarySong from '$assets/mother-mary-1.wav'
   import trackEveryCellInMyBody from '$assets/every-cell-in-my-body.wav'
@@ -414,18 +416,18 @@
 
             <section id={events.saxophonemeditations.id}>
               <enhanced:img
-                class="mx-auto h-auto w-full max-w-[350px] rounded-md object-cover"
-                src={trolleboSaxophoneMeditations}
-                alt="Saxophone meditations in the forest, a picture of a mystical creature in Rångedala"
+                class="mx-auto h-auto w-full max-w-[350px] rounded-md object-cover sm:max-w-[500px]"
+                src={instrumentsAndNature}
+                alt="Saxophone meditations in a clearing in the forest"
               />
               <h2 class="mt-8 mb-4 text-center font-display text-4xl font-bold">
                 {events.saxophonemeditations.title}
               </h2>
               <div class="mx-auto mb-2 max-w-screen-sm">
                 <p class="my-2">
-                  Would you like this calm your nervous system? Find more peace
-                  in your life, more clarity? Then you are welcome to saxophone
-                  meditation.
+                  Would you like to calm your nervous system? Find more peace in
+                  your life, more clarity? Then you are welcome my saxophone
+                  meditations.
                 </p>
 
                 <Divider />
@@ -492,7 +494,7 @@
                 </div>
 
                 <p class="py-2 text-center">
-                  You can find updates to the event at my instagram: <a
+                  You can also find updates to the event at my instagram: <a
                     href={instagramProfileLink}
                     target="_blank"
                     class="text-[#004b47] underline-offset-2 hover:text-[#004b47] hover:underline focus:underline"
