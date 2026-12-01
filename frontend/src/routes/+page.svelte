@@ -103,7 +103,7 @@
             <p class="my-8">With love, Maggan/Varda</p>
             <enhanced:img
               src={treeOfVarda}
-              alt="A picture of a tree that represents Varda"
+              alt="A tree that represents Varda"
               class="mx-auto mt-8 h-auto w-full max-w-[350px] rounded-md object-cover"
             />
             <p class="align-right mt-2 mb-4 text-[10px]">Photo Lindsey B</p>
@@ -253,7 +253,7 @@
               <li>
                 <enhanced:img
                   src={allerthsBageriLogo}
-                  alt="Allerths bageri profile picture"
+                  alt="Allerths bageri logotype"
                   class="mr-2 inline-block h-8 w-8 rounded-full object-cover shadow-md"
                 />
                 <a
@@ -298,7 +298,7 @@
             <enhanced:img
               class="mx-auto h-auto w-full max-w-[350px] rounded-md object-cover"
               src={crystalBowlsTuning}
-              alt="A picture of Maggan playing the crystal bowls."
+              alt="Maggan playing the crystal bowls."
             />
           </article>
 
@@ -341,7 +341,7 @@
                 <enhanced:img
                   class="mx-auto mt-2 mb-6 h-auto w-full max-w-[350px] rounded-sm object-cover"
                   src={soundConcert1}
-                  alt="A picture from the sound concert of the participants."
+                  alt="Participants of the sound concert"
                 />
 
                 <h3 class="text-center">Participants from left to right:</h3>
@@ -656,7 +656,7 @@
           <enhanced:img
             class="mx-auto my-8 h-auto w-full max-w-[400px] rounded-md object-cover"
             src={treeOfVardaWithText}
-            alt="A picture of a tree that represents Varda, inviting you to send an email"
+            alt="A tree that represents Varda, inviting you to send an email"
           />
           <Divider />
           <article class="my-4 w-full px-4 pt-4" id="read-more">
