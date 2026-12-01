@@ -128,7 +128,9 @@
           <p class="mx-auto max-w-sm py-2 text-center text-balance">
             My library of meditation music and uplifting music are taking place.
             My music will make you feel more aligned with who you truly are,
-            help you to calm your nervous system and make you more grounded.
+            help you to calm your nervous system and make you more grounded so
+            you can move on with your life. You don't have to feel stuck
+            anymore.
           </p>
           <p class="mx-auto max-w-sm py-2 text-center">
             You can buy some of my music already just by sending me an email. A
